@@ -1,0 +1,61 @@
+:root,
+[data-theme='light'] {
+  --bg-canvas: #f3f0ea;
+  --bg-surface: #ece9e2;
+  --bg-input: #f9f7f3;
+  --text-primary: #1f1e1d;
+  --text-secondary: #6b665e;
+  --border-hairline: #d8d4cc;
+  --accent: #b5562f;
+  --accent-hover: #994624;
+  --accent-fg: #ffffff;
+  --status-pass: #2a7349;
+  --status-pass-bg: #e3f0e8;
+  --status-warn: #8f5e12;
+  --status-warn-bg: #f4ebd8;
+  --status-fail: #c62828;
+  --status-fail-bg: #f7e2e2;
+}
+
+[data-theme='dark'] {
+  --bg-canvas: #1f1e1d;
+  --bg-surface: #2a2826;
+  --bg-input: #232120;
+  --text-primary: #ece9e2;
+  --text-secondary: #a9a59c;
+  --border-hairline: #3a3733;
+  --accent: #d98a6c;
+  --accent-hover: #e39e84;
+  --accent-fg: #1f1e1d;
+  --status-pass: #4caf7a;
+  --status-pass-bg: #1e3328;
+  --status-warn: #d49b38;
+  --status-warn-bg: #362c1c;
+  --status-fail: #e55353;
+  --status-fail-bg: #3b2020;
+}
+
+:root {
+  --font-sans: 'Be Vietnam Pro', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Consolas, monospace;
+
+  --text-xs: 12px;
+  --text-sm: 14px;
+  --text-md: 16px;
+  --text-lg: 20px;
+  --text-xl: 25px;
+  --text-2xl: 31px;
+  --text-3xl: 39px;
+
+  --sp-1: 4px;
+  --sp-2: 8px;
+  --sp-3: 12px;
+  --sp-4: 16px;
+  --sp-6: 24px;
+  --sp-8: 32px;
+  --sp-12: 48px;
+  --sp-16: 64px;
+
+  --radius-sm: 6px;
+  --radius-md: 10px;
+}
