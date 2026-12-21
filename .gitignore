@@ -1,5 +1,8 @@
 node_modules/
 dist/
+artifacts/
+.env
+.env.*
 qa_out/
 *.log
 .DS_Store

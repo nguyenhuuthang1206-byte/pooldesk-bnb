@@ -46,11 +46,17 @@ npm run build   # Type-checks and produces dist/
 npm run dev     # Starts local Vite server
 ```
 
-## Honest Scope & Trade-offs
+## Threat Model & Real vs. Simulated Scope
 
-- **Zero-fund interactive mode:** Key derivation and Poseidon note calculations run client-side with deterministic EIP-712 test signatures so anyone can test all five flows without risking mainnet funds or exposing private keys.
-- **On-chain reads vs. broadcasts:** Mainnet block height, `PoolVault` cursor, `ASPRegistry` root/IPFS CID, and all 7 contract bytecodes are queried live from BNB Chain Mainnet RPCs. Yield accrual numbers in Tab 5 are labeled explicitly as deterministic projections based on a configurable reference APY.
-- **Full Groth16 proving:** Generating production Groth16 proofs in-browser requires fetching circuit artifacts (`.wasm` / `.zkey`) via IPFS gateways; PoolDesk focuses on instant cryptographic verification, fee/conservation validation, and compliance bundle generation.
+See [THREAT_MODEL.md](./THREAT_MODEL.md) for ASP censorship vs. zero-fee ragequit guarantees, UTXO value conservation, viewing-key boundaries, and relayer trust assumptions.
+
+| Component | Status | Verification |
+| --- | --- | --- |
+| Live BNB Chain Mainnet (`56`) verification of all 7 Privacy Pools v2 contracts + live `ASPRegistry` root/IPFS CID | **Live RPC** | `test/sdkWorkbench.test.mjs` |
+| `@0xbow/privacy-pools-v2-sdk@1.1.0` EIP-712 key derivation & BN254 Poseidon commitments/nullifiers | **Real SDK** | `src/engine/sdkWorkbench.ts` |
+| `contracts/PoolDeskComplianceAnchor.sol` (anchors ASP root + compliance bundle digest + commitment leaf) | **Compiled & ABI-tested** (`solc 0.8.24`, 0 warnings) | `npm run compile`, `npm run estimate:gas`, `test/anchorContract.test.mjs` |
+| BSC Testnet (`chainId 97`) compliance anchor deployment & E2E tx | **Script-ready** (awaiting testnet `tBNB`) | `npm run deploy:testnet` & `npm run e2e:testnet` |
+| `ppUSDT` Tab 5 yield accrual & full Groth16 browser `.zkey` proving | **Explicitly labeled projection / external IPFS circuit boundary** | Documented in [THREAT_MODEL.md](./THREAT_MODEL.md) |
 
 ## License
 
