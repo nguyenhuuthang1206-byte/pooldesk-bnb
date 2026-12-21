@@ -537,7 +537,7 @@ function render(): void {
           <div class="col-4">
             <div class="card">
               <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px">
-                <h3>Live Mainnet State</h3>
+                <h2 style="font-size:1.1rem;margin:0">Live Mainnet State</h2>
                 <span class="badge badge-pass"><span class="dot"></span>CHAIN 56</span>
               </div>
               <div class="kpi-list">
@@ -578,11 +578,11 @@ function render(): void {
           </div>
 
           <div class="tabs" role="tablist">
-            <button class="tab-btn ${state.activeTab === 'deposit' ? 'active' : ''}" data-tab="deposit">1. Deposit &amp; Keys</button>
-            <button class="tab-btn ${state.activeTab === 'transfer' ? 'active' : ''}" data-tab="transfer">2. Shielded Transfer</button>
-            <button class="tab-btn ${state.activeTab === 'withdraw' ? 'active' : ''}" data-tab="withdraw">3. ASP Withdrawal</button>
-            <button class="tab-btn ${state.activeTab === 'swap' ? 'active' : ''}" data-tab="swap">4. RelaySwaps</button>
-            <button class="tab-btn ${state.activeTab === 'yield' ? 'active' : ''}" data-tab="yield">5. ppUSDT &amp; Audit</button>
+            <button role="tab" aria-selected="${state.activeTab === 'deposit'}" class="tab-btn ${state.activeTab === 'deposit' ? 'active' : ''}" data-tab="deposit">1. Deposit &amp; Keys</button>
+            <button role="tab" aria-selected="${state.activeTab === 'transfer'}" class="tab-btn ${state.activeTab === 'transfer' ? 'active' : ''}" data-tab="transfer">2. Shielded Transfer</button>
+            <button role="tab" aria-selected="${state.activeTab === 'withdraw'}" class="tab-btn ${state.activeTab === 'withdraw' ? 'active' : ''}" data-tab="withdraw">3. ASP Withdrawal</button>
+            <button role="tab" aria-selected="${state.activeTab === 'swap'}" class="tab-btn ${state.activeTab === 'swap' ? 'active' : ''}" data-tab="swap">4. RelaySwaps</button>
+            <button role="tab" aria-selected="${state.activeTab === 'yield'}" class="tab-btn ${state.activeTab === 'yield' ? 'active' : ''}" data-tab="yield">5. ppUSDT &amp; Audit</button>
           </div>
 
           <div class="grid-12">
