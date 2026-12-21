@@ -453,7 +453,7 @@ function renderInspector(): string {
         <div class="kv-item"><span class="kv-k">Yield Note Poseidon Commitment</span><span class="kv-v">${esc(y.yieldNoteCommitment)}</span></div>
         <div class="kv-item"><span class="kv-k">Notice</span><span class="kv-v">${esc(y.simulationNotice)}</span></div>
       </div>
-      <pre class="code-block">${esc(y.auditBundleJson)}</pre>
+      <pre class="code-block" tabindex="0">${esc(y.auditBundleJson)}</pre>
     `;
   }
 
@@ -601,7 +601,7 @@ function render(): void {
             </div>
             <span class="mono" style="font-size:12px;color:var(--text-secondary)">${t ? `Verified ${esc(t.fetchedAtIso)}` : 'Pending RPC'}</span>
           </div>
-          <div class="table-wrap">
+          <div class="table-wrap" tabindex="0">
             <table>
               <thead>
                 <tr>
@@ -627,7 +627,7 @@ function render(): void {
               <p class="section-desc">Single left-to-right data flow from client-side key derivation to live BNB Chain Mainnet contracts.</p>
             </div>
           </div>
-          <div class="arch-wrap">
+          <div class="arch-wrap" tabindex="0">
             <svg class="arch-svg" viewBox="0 0 1040 210" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="PoolDesk BNB Chain architecture diagram">
               <defs>
                 <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
