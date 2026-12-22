@@ -1,0 +1,32 @@
+{
+  "network": "bsc-testnet",
+  "chainId": 97,
+  "rpc": "https://bsc-testnet-rpc.publicnode.com",
+  "contractName": "PoolDeskComplianceAnchor",
+  "address": "0xFEeF20C0282cA970fa8361F606Eda23F0607831A",
+  "deployer": "0xE651f9C2B533b4ab9024BC0019CC667e9e25278f",
+  "txHash": "0x096d57cf4fdd5fa4af27ec7be7a84afb9a2240c003bb2af493428ec0c18f2225",
+  "blockNumber": 149895276,
+  "gasUsed": "430066",
+  "bscscanAddress": "https://testnet.bscscan.com/address/0xFEeF20C0282cA970fa8361F606Eda23F0607831A",
+  "bscscanTx": "https://testnet.bscscan.com/tx/0x096d57cf4fdd5fa4af27ec7be7a84afb9a2240c003bb2af493428ec0c18f2225",
+  "deployedAt": "2026-12-22T04:20:44.010Z",
+  "verification": {
+    "sourcify": "exact_match",
+    "matchId": "62930537",
+    "sourcifyUrl": "https://repo.sourcify.dev/97/0xFEeF20C0282cA970fa8361F606Eda23F0607831A",
+    "verifiedAt": "2026-12-22T04:21:08Z",
+    "bscscanVerifyGuid": "inm2lwbvqpsdrhwciaeryjryzxfi4bbwgnp35fzdjxebch9crw"
+  },
+  "e2e": {
+    "auditId": "0x61fba8746610f7dfe7f1032de1ed7fb00bc1c70e7c3cc482b3a9bfd778c5ebe8",
+    "anchorTx": "0x1c84feb29d98a52273fa86bee99df243dd566c4ed85868ae85e30e8b33d039c5",
+    "anchorBlock": 149895289,
+    "bscscanAnchorTx": "https://testnet.bscscan.com/tx/0x1c84feb29d98a52273fa86bee99df243dd566c4ed85868ae85e30e8b33d039c5",
+    "checks": {
+      "rejectedZeroAsp": true,
+      "verified": true,
+      "rejectedDuplicateAudit": true
+    }
+  }
+}

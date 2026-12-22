@@ -7,7 +7,7 @@ PoolDesk reads live state from all 7 deterministic Privacy Pools v2 contracts on
 ## Live Demo & Verification
 
 - **Live Web App:** https://nguyenhuuthang1206-byte.github.io/pooldesk-bnb/
-- **Target Network:** BNB Smart Chain Mainnet (Chain ID `56`)
+- **Target Network:** BNB Smart Chain Mainnet (Chain ID `56`) + BSC Testnet (`chainId: 97`) verified compliance anchor [`0xFEeF20C0282cA970fa8361F606Eda23F0607831A`](https://testnet.bscscan.com/address/0xFEeF20C0282cA970fa8361F606Eda23F0607831A) ([Sourcify Exact Match](https://repo.sourcify.dev/97/0xFEeF20C0282cA970fa8361F606Eda23F0607831A))
 - **SDK Package:** `@0xbow/privacy-pools-v2-sdk@1.1.0` + `viem`
 
 ### Why This Exists
@@ -54,8 +54,8 @@ See [THREAT_MODEL.md](./THREAT_MODEL.md) for ASP censorship vs. zero-fee ragequi
 | --- | --- | --- |
 | Live BNB Chain Mainnet (`56`) verification of all 7 Privacy Pools v2 contracts + live `ASPRegistry` root/IPFS CID | **Live RPC** | `test/sdkWorkbench.test.mjs` |
 | `@0xbow/privacy-pools-v2-sdk@1.1.0` EIP-712 key derivation & BN254 Poseidon commitments/nullifiers | **Real SDK** | `src/engine/sdkWorkbench.ts` |
-| `contracts/PoolDeskComplianceAnchor.sol` (anchors ASP root + compliance bundle digest + commitment leaf) | **Compiled & ABI-tested** (`solc 0.8.24`, 0 warnings) | `npm run compile`, `npm run estimate:gas`, `test/anchorContract.test.mjs` |
-| BSC Testnet (`chainId 97`) compliance anchor deployment & E2E tx | **Script-ready** (awaiting testnet `tBNB`) | `npm run deploy:testnet` & `npm run e2e:testnet` |
+| `contracts/PoolDeskComplianceAnchor.sol` (anchors ASP root + compliance bundle digest + commitment leaf) | **Live & Verified on BSC Testnet** (`solc 0.8.24`, `exact_match` on Sourcify) | [`0xFEeF20C0...831A`](https://testnet.bscscan.com/address/0xFEeF20C0282cA970fa8361F606Eda23F0607831A) ([Deploy Tx](https://testnet.bscscan.com/tx/0x096d57cf4fdd5fa4af27ec7be7a84afb9a2240c003bb2af493428ec0c18f2225), Block `#149,895,276`, [`deployments/bsc-testnet.json`](deployments/bsc-testnet.json)) |
+| BSC Testnet (`chainId 97`) E2E flow (`anchorComplianceBundle`, `verifyComplianceBundle`, 2 negative checks) | **Live On-Chain** | [Anchor Tx](https://testnet.bscscan.com/tx/0x1c84feb29d98a52273fa86bee99df243dd566c4ed85868ae85e30e8b33d039c5) (Block `#149,895,289`) |
 | `ppUSDT` Tab 5 yield accrual & full Groth16 browser `.zkey` proving | **Explicitly labeled projection / external IPFS circuit boundary** | Documented in [THREAT_MODEL.md](./THREAT_MODEL.md) |
 
 ## License

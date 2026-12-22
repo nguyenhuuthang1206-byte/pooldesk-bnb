@@ -613,7 +613,16 @@ function render(): void {
                   <th>Status</th>
                 </tr>
               </thead>
-              <tbody>${contractRows}</tbody>
+              <tbody>${contractRows}
+                <tr>
+                  <td><strong>PoolDeskComplianceAnchor</strong></td>
+                  <td class="mono"><a href="https://testnet.bscscan.com/address/0xFEeF20C0282cA970fa8361F606Eda23F0607831A" target="_blank" rel="noreferrer">0xFEeF20C0...831A</a> (Chain 97)</td>
+                  <td>Verified BSC Testnet ASP &amp; Compliance Anchor (<a href="https://repo.sourcify.dev/97/0xFEeF20C0282cA970fa8361F606Eda23F0607831A" target="_blank" rel="noreferrer">Sourcify</a> · <a href="https://testnet.bscscan.com/tx/0x1c84feb29d98a52273fa86bee99df243dd566c4ed85868ae85e30e8b33d039c5" target="_blank" rel="noreferrer">E2E Tx</a>)</td>
+                  <td class="num">1,776 B</td>
+                  <td class="num">0 tBNB</td>
+                  <td><span class="badge pass">VERIFIED</span></td>
+                </tr>
+              </tbody>
             </table>
           </div>
         </div>
