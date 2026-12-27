@@ -5,6 +5,8 @@ Compliant shielded treasury workbench built on `@0xbow/privacy-pools-v2-sdk@1.1.
 PoolDesk reads live state from all 7 deterministic Privacy Pools v2 contracts on BNB Chain and runs all five protocol flows directly in the browser or Node test suite: shielded deposits, UTXO transfers, ASP-checked withdrawals (plus emergency ragequit), private swaps through `RelaySwaps`, and `ppUSDT` yield/compliance audit export.
 
 ## Live Demo & Verification
+- **Demo Video (1080p):** https://youtu.be/EisMq93f39o
+- **HackQuest Submission:** https://www.hackquest.io/projects/PoolDesk
 
 - **Live Web App:** https://nguyenhuuthang1206-byte.github.io/pooldesk-bnb/
 - **Target Network:** BNB Smart Chain Mainnet (Chain ID `56`) + BSC Testnet (`chainId: 97`) verified compliance anchor [`0xFEeF20C0282cA970fa8361F606Eda23F0607831A`](https://testnet.bscscan.com/address/0xFEeF20C0282cA970fa8361F606Eda23F0607831A) ([Sourcify Exact Match](https://repo.sourcify.dev/97/0xFEeF20C0282cA970fa8361F606Eda23F0607831A))
